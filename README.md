@@ -2,6 +2,10 @@
 <h3 align="center">Cloud & DevOps Engineer | SRE | Platform Engineering | Observability | AI Infrastructure</h3>
 <p align="center"> Building cloud-native platforms, automating infrastructure, and engineering reliable, scalable systems. </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=PrasadBiswal&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
+</p>
+
 ---
 
 ## 🚀 About Me
