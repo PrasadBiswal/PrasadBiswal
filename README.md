@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Debiprasad Biswal 👋</h1>
+<h1 align="center">Hi, I'm Deviprasad Biswal 👋</h1>
 <h3 align="center">Cloud & DevOps Engineer · I build .NET microservice platforms and ship them to AWS with Terraform, Kubernetes and GitOps</h3>
 
 <p align="center">
