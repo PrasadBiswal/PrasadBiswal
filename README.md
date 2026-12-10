@@ -1,45 +1,55 @@
 <h1 align="center">Hi, I'm Debiprasad Biswal 👋</h1>
-<h3 align="center">Cloud & DevOps Engineer · I build .NET microservice platforms and ship them to AWS with Terraform, Kubernetes and GitOps</h3>
-
-<p align="center">
-  <a href="https://github.com/PrasadBiswal?tab=repositories"><img src="https://img.shields.io/badge/GitHub-PrasadBiswal-181717?style=for-the-badge&logo=github" alt="GitHub repositories"/></a>
-  <img src="https://img.shields.io/badge/Focus-Platform%20Engineering-0A66C2?style=for-the-badge" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20Azure-FF9900?style=for-the-badge&logo=amazonwebservices" alt="Cloud"/>
-</p>
+<h3 align="center">Cloud & DevOps Engineer | SRE | Platform Engineering | Observability | AI Infrastructure</h3>
+<p align="center"> Building cloud-native platforms, automating infrastructure, and engineering reliable, scalable systems. </p>
 
 ---
 
-### 🧑‍💻 About me
+## 🚀 About Me
 
-- 🔭 **Building [Orbitcart](https://github.com/PrasadBiswal/orbitcart-commerce)**: 12 .NET microservices delivered to AWS EKS with GitOps, split the way real platform teams do it: app code, reusable pipelines, Terraform modules, live environments and ArgoCD state each in their own repo.
-- ⚙️ **Built [AegisFlow](https://github.com/PrasadBiswal/aegisflow-microservices-monorepo)**: a 10-service .NET monorepo with database-per-service, per-service CI, Trivy image scanning, GitHub OIDC to AWS, Terraform (VPC/EKS/RDS/ECR), Helm and ArgoCD.
-- 🌱 **Focus areas:** CI/CD, infrastructure as code, Kubernetes, DevSecOps, cloud-native .NET.
-- 💬 **Ask me about:** GitHub Actions, Terraform on AWS, EKS, Docker, Jenkins pipelines, ArgoCD.
-
----
-
-### 🛠️ Tech stack
-
-**Cloud & IaC**
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,terraform,ansible" alt="AWS, Azure, Terraform, Ansible"/>
-</p>
-
-**Containers, CI/CD & GitOps**
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,jenkins,git,github" alt="Docker, Kubernetes, GitHub Actions, Jenkins, Git, GitHub"/>
-  <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD"/>
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm"/>
-</p>
-
-**Languages & backend**
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,python,bash,powershell,linux" alt=".NET, C#, Python, Bash, PowerShell, Linux"/>
-</p>
+- ☁️ Cloud & DevOps Engineer focused on AWS and Cloud-Native Infrastructure.
+- ⚙️ Building and automating infrastructure using Terraform, Docker, Kubernetes, and GitOps.
+- 🚀 Interested in Platform Engineering, SRE, and Production Reliability.
+- 📊 Engineering observability with Prometheus, Grafana, and OpenTelemetry.
+- 🔐 Exploring DevSecOps, infrastructure security, and secure CI/CD pipelines.
+- 🤖 Exploring AI Infrastructure, LLMOps, and Agentic Systems.
+- 🛠️ Passionate about building, troubleshooting, automating, and operating production-grade systems.
 
 ---
 
-### 🚀 Featured projects
+## 🧰 Tech Stack
+
+**Cloud & Infrastructure**\
+AWS · Azure · Terraform · Linux · Networking
+
+**DevOps & CI/CD**\
+Docker · Kubernetes · GitHub Actions · Jenkins · Helm · GitOps
+
+**SRE & Observability**\
+Prometheus · Grafana · OpenTelemetry · Monitoring · Logging · Distributed Tracing
+
+**Programming & Automation**\
+Python · Bash · PowerShell
+
+**Backend & Databases**\
+.NET · C# · SQL Server
+
+**Security & AI Infrastructure**\
+IAM · DevSecOps · Container Security · LLM Infrastructure · Agentic Systems
+
+---
+
+## 🎯 What I'm Building & Exploring
+
+- Cloud-native microservices platforms.
+- Automated Infrastructure as Code and GitOps workflows.
+- Production-grade Kubernetes deployment architectures.
+- End-to-end CI/CD and DevSecOps pipelines.
+- Observability platforms for metrics, logs, and traces.
+- AI infrastructure and agentic application architectures.
+
+---
+
+## 📂 Featured Projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -48,31 +58,8 @@
 
 ---
 
-### 🧱 How I ship
+## 📌 Connect With Me
 
-```mermaid
-flowchart LR
-  A[Push / Pull request] --> B[GitHub Actions<br/>build · test · scan]
-  B --> C[(Amazon ECR)]
-  B --> D[GitOps repo<br/>Helm values + image tags]
-  D --> E[Argo CD]
-  E --> F[AWS EKS]
-  G[Terraform / Terragrunt] --> H[VPC · EKS · RDS · ECR · OIDC]
-  H -.-> F
-```
+- GitHub: [PrasadBiswal](https://github.com/PrasadBiswal)
 
----
-
-### 📈 GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PrasadBiswal&hide_border=true&area=true" alt="Contribution graph"/>
-</p>
-
----
-
-### 📫 Connect with me
-
-<p>
-  <a href="https://github.com/PrasadBiswal"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
+<p align="center"> <i>Build. Automate. Observe. Secure. Scale. 🚀</i> </p>
