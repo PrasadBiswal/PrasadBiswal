@@ -45,9 +45,6 @@
 |---|---|---|
 | [**AegisFlow**](https://github.com/PrasadBiswal/aegisflow-microservices-monorepo) | 10 .NET microservices (users, catalog, inventory, cart, orders, payments, shipping, notifications, reviews, reporting), each with its own SQL Server database, EF Core migrations, health checks and tests | .NET · Docker Compose · GitHub Actions · Trivy · Terraform · EKS · RDS · ECR · Helm · ArgoCD |
 | [**Orbitcart**](https://github.com/PrasadBiswal/orbitcart-commerce) 🚧 | 12-service e-commerce platform on AWS EKS, built as a multi-repo platform: [pipelines](https://github.com/PrasadBiswal/orbitcart-platform-pipelines) · [Terraform modules](https://github.com/PrasadBiswal/orbitcart-terraform-modules) · [live envs](https://github.com/PrasadBiswal/orbitcart-infra-live) · [GitOps](https://github.com/PrasadBiswal/orbitcart-gitops) | .NET 10 · GitHub Actions · gitleaks · Terraform/Terragrunt · Ansible · ArgoCD · EKS |
-| [**Enterprise Order Management**](https://github.com/PrasadBiswal/enterprise-order-management-platform) | Order lifecycle backend with Clean Architecture and tests for every layer, deployed by CI/CD to Azure | .NET 8 · GitHub Actions · Azure App Service |
-| [**OrionOps Platform**](https://github.com/PrasadBiswal/orionops-platform) | Secure, cloud-ready backend API with layered architecture and EF Core migrations | .NET · EF Core |
-| [**SRE Heartbeat API**](https://github.com/PrasadBiswal/sre-heartbeat-api) | Containerised Python health-check service with a Jenkins pipeline and tests | Python · Docker · Jenkins |
 
 ---
 
